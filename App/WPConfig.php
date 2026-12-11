@@ -75,7 +75,7 @@ class WPConfig
                 $wpConfig,
                 $matches
             )) {
-                IntegrationException::throwException('Unable to extract values from wp-config.php');
+                throw new IntegrationFatalException('Unable to extract values from wp-config.php');
             }
 
             $this->data[$storeId] = array_combine($matches[1], $matches[3]);

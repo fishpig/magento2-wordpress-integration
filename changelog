@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.33.5] - 2026-12-11
+### [Fixed]
+- Fixed a fatal error (class not found) when no values could be read from
+  wp-config.php in Local mode. An IntegrationFatalException is now thrown.
+
 ## [3.33.4] - 2026-11-23
 ### [Security]
 - Improved how Magento directives ({{block}}, {{widget}} etc) are rendered in
